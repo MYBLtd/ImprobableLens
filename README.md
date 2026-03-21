@@ -128,7 +128,7 @@ No account required. No cloud dependency. Just launch the app and use it.
   <img src="docs/images/Screenshot 2026-03-21 at 12.41.50.png" alt="Calibration mode" width="760">
 </p>
 
-### PCB inspection
+### PCB inspection or whatever you want to capture
 
 <p align="center">
   <img src="docs/images/Screenshot 2026-03-21 at 13.46.54.png" alt="ARM chip under microscope" width="380">
