@@ -10,7 +10,7 @@
 ![ChaoticVolt](https://img.shields.io/badge/ChaoticVolt-Improbable_Lens-111111?style=for-the-badge)
 
 <p align="center">
-  <img src="docs/images/4e_3_1024.jpg" alt="Improbable Lens icon" width="160">
+  <img src="docs/images/4e_3_1024.png" alt="Improbable Lens icon" width="160">
 </p>
 
 <p align="center">
@@ -19,8 +19,8 @@
 </p>
 
 <p align="center">
-  <a href="YOUR_WEBSITE_HERE">Website</a> •
-  <a href="YOUR_APP_STORE_LINK_HERE">Mac App Store</a>
+  <a href="https://chaoticvolt.eu/other-software/">ChaoticVolt</a> •
+  <a href="https://apps.apple.com/us/app/improbable-lens/id6759963777">Mac App Store</a>
 </p>
 
 ---
@@ -105,14 +105,14 @@ No account required. No cloud dependency. Just launch the app and use it.
 ### Live view for inspection
 
 <p align="center">
-  <img src="docs/images/Screenshot1.jpeg" alt="Live microscope view of colored wires" width="760">
+  <img src="docs/images/Screenshot1.png" alt="Live microscope view of colored wires" width="760">
 </p>
 
 ### Fine detail and macro work
 
 <p align="center">
-  <img src="docs/images/Screenshot 2026-03-21 at 12.19.00.jpeg" alt="Close-up inspection view" width="380">
-  <img src="docs/images/Screenshot 2026-03-21 at 12.22.28.jpeg" alt="Seeds under microscope view" width="380">
+  <img src="docs/images/Screenshot 2026-03-21 at 12.19.00.png" alt="Close-up inspection view" width="380">
+  <img src="docs/images/Screenshot 2026-03-21 at 12.22.28.png" alt="Seeds under microscope view" width="380">
 </p>
 
 ### Tiny markings and component details
@@ -131,7 +131,7 @@ No account required. No cloud dependency. Just launch the app and use it.
 ### PCB inspection
 
 <p align="center">
-  <img src="docs/images/Screenshot 2026-03-21 at 13.46.54.jpeg" alt="ARM chip under microscope" width="380">
+  <img src="docs/images/Screenshot 2026-03-21 at 13.46.54.png" alt="ARM chip under microscope" width="380">
   <img src="docs/images/Screenshot 2026-03-21 at 12.31.20.png" alt="PCB component close-up" width="380">
 </p>
 
